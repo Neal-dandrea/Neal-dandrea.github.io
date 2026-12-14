@@ -725,7 +725,7 @@
      listed dates rather than a continuum. */
 
   const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
-                  "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+                  "Jul", "August", "Sep", "Oct", "Nov", "Dec"];
 
   function expiryLabel(T) {
     const base = new Date(market.date + "T00:00:00");
