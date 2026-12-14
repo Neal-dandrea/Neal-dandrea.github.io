@@ -7,6 +7,7 @@ Every mark here is the real one, taken from the organization's own site.
 | `uc.svg` | University of Cincinnati wordmark | inline SVG in the `uc.edu` header |
 | `osu.svg` | Ohio State stacked mark, Block O in brand scarlet | `osu.edu/images/osu-logo-stacked.svg` |
 | `dexcom.svg` | Dexcom wordmark | inline SVG in the `dexcom.com` header |
+| `pg.svg` | Procter & Gamble round mark, one file for both color schemes | Wikimedia Commons |
 | `iras-logo.png` | IRAS Lab wordmark | `ceas5.uc.edu/IRAS-Lab/` |
 | `eq.svg` | EQ logotype | set by hand; see below |
 | `advisor-ou-ma.jpg` | Ou Ma headshot, square crop, 256px | the lab site |
